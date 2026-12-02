@@ -1,47 +1,54 @@
-:::writing{variant="document" id="58321"}
-# Hangman Game – Python
 
-## About the Project
-This project is a command-line Hangman game developed using Python as part of my Python Programming Internship at Datheon.
+# Datheon Python Programming Internship
 
-The player must guess a randomly selected English word one letter at a time before running out of attempts.
+This repository contains Python projects completed as part of the Datheon Python Programming Internship.
 
-## Features
-- Random word selection from an external word list.
-- Six incorrect attempts per game.
-- ASCII hangman illustrations.
-- Hidden word display.
-- Input validation.
-- Prevention of duplicate guesses.
-- Win and lose conditions.
-- Play Again functionality.
+## Completed Tasks
+
+### Task 1: Hangman Game
+A console-based word guessing game in which players guess a randomly selected word within six attempts.
+
+**Features:**
+- Random word selection from a word list.
+- Six attempts to guess the word.
+- ASCII hangman display.
+- Prevents repeated guesses from reducing attempts.
+- Play-again option.
+
+**Folder:** Root directory
+
+### Task 2: Investment Portfolio Tracker
+A Python application that calculates stock investment values, profit or loss, and percentage returns.
+
+**Features:**
+- S&P 500 ticker validation.
+- Investment and current value calculations.
+- Profit/loss percentage calculation.
+- Formatted console output.
+- CSV portfolio report generation.
+
+**Folder:** `Task-2-Portfolio-Tracker`
 
 ## Technologies Used
-- Python 3
-- Random module
-- Set data structure
-- File handling
+- Python
+- CSV
+- Git and GitHub
 
-## Project Files
-- `hangman.py` – Main game implementation.
-- `words.txt` – English word list.
-- `README.md` – Project documentation.
+## Repository Structure
 
-## How to Run
-
-1. Install Python 3.
-2. Clone this repository.
-3. Open the project folder in a terminal.
-4. Run:
-
-```bash
-python hangman.py
+```text
+Datheon_Python_Programming_Internship/
+│
+├── hangman.py
+├── words.txt
+├── README.md
+│
+└── Task-2-Portfolio-Tracker/
+    ├── portfolio.py
+    ├── constituents.csv
+    ├── portfolio_summary.csv
+    └── README.md
 ```
-
-## Learning Outcomes
-Through this project, I practised Python fundamentals, loops, conditional statements, functions, file handling, sets, input validation, and Git/GitHub basics.
 
 ## Author
 Muddada Likhitha
-
-:::
